@@ -195,7 +195,20 @@ textarea[readonly] {
     @keyframes spin {
       to { transform: rotate(360deg); }
     }
-    
+        /* ===== ANIMASI LONCENG BERGETAR ===== */
+    @keyframes bellRing {
+      0%, 100% { transform: rotate(0); }
+      10% { transform: rotate(14deg); }
+      20% { transform: rotate(-12deg); }
+      30% { transform: rotate(10deg); }
+      40% { transform: rotate(-8deg); }
+      50% { transform: rotate(4deg); }
+      60% { transform: rotate(0); }
+    }
+    .bell-alert {
+      animation: bellRing 1.5s ease-in-out infinite;
+      transform-origin: top center;
+    }
     /* ===== DARK MODE OVERRIDES ===== */
     .dark body { background-color: #0f172a; color: #f1f5f9; }
     .dark .bg-white { background-color: #1e293b !important; color: #f1f5f9; }
